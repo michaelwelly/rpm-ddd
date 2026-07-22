@@ -100,3 +100,10 @@ Key entry points:
 See `AGENTS.md` for the full repository guidelines, branch policy, and commit conventions.
 
 > **Branch policy:** never commit directly to `main`. Work on `story/N-slug` or `task/N-slug` branches.
+
+## Astor Butler Review Pack
+
+This repository can also act as a DDD/Continue rule base for reviewing and
+building `michaelwelly/Astor_Butler_MVP`. The Astor-specific playbook lives in
+[`docs/astor-butler/`](docs/astor-butler/) and defines the agent roles:
+implementer, DDD reviewer, RF marketer, and US marketer.
